@@ -1,0 +1,8 @@
+Input verified mapping rows: 380
+Unique sense-frame peptide regions analyzed: 32
+Loci with matched transcripts: 61
+Species: chimpanzee, macaque, dog, cow, mouse, chicken, zebrafish
+Same-exon random windows per peptide/species: 15
+Random seed: 42
+phyloP valid peptide/host pairs: 32; median peptide=0.06497761047008548; median host exon=0.1336507057949961; paired Wilcoxon p=0.8900027303025126
+Interpretation: sequence conservation metrics do not establish translation or antimicrobial activity.

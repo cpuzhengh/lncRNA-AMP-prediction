@@ -1,0 +1,5 @@
+GTEx release: v11 (2025-08-22), gene median TPM, GENCODE v47, 68 tissues
+Input loci: 61
+Quantified loci: 57
+IDs absent from the median TPM table (4): ENSG00000272815, ENSG00000290788, ENSG00000291117, ENSG00000293429
+Expression matrix dimensions: 57 genes x 68 tissues

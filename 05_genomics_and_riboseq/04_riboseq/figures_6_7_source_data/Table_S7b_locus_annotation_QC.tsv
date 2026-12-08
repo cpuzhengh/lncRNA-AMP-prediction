@@ -1,0 +1,5 @@
+region_id	transcript	ENSG	chrom	strand	coding_segment_number	exon_start_1based	exon_end_1based	ORF_segment_start	ORF_segment_end	start_codon	downstream_stop_excluded_from_ORF	translation_verified	same_strand_CDS_features_overlapping_ORF	same_strand_CDS_features_overlapping_LTM_window	other_same_strand_TIS_windows_overlapping
+R0798	ENST00000551898.3	ENSG00000247774.10	chr12	-	1	47216165	47216264	47216165	47216213	ATG	TGA	True	0	0	1
+R0798	ENST00000551898.3	ENSG00000247774.10	chr12	-	2	47206511	47206588	47206584	47206588	ATG	TGA	True	0	0	1
+R1885	ENST00000668995.1	ENSG00000259768.9	chr16	+	1	72713333	72713416	72713380	72713416	ATG	TGA	True	0	0	1
+R1885	ENST00000668995.1	ENSG00000259768.9	chr16	+	2	72713947	72713989	72713947	72713951	ATG	TGA	True	0	0	1
