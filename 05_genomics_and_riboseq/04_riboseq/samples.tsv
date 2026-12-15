@@ -1,0 +1,6 @@
+SRR	GSE	condition	offset_mode	bam
+SRR2732970	GSE74279	Jurkat_LTM	by_length	bam/SRR2732970_Aligned.sortedByCoord.out.bam
+SRR2733100	GSE74279	Jurkat_CHX	by_length	bam/SRR2733100_Aligned.sortedByCoord.out.bam
+SRR20106168	GSE208041	THP1_LPS_3h	fixed_12	bam/SRR20106168_Aligned.sortedByCoord.out.bam
+SRR15324714	GSE158930	HBEC_mock_4h_rep1	fixed_12	bam/SRR15324714_Aligned.sortedByCoord.out.bam
+SRR15324723	GSE158930	HBEC_infected_24h_rep1	fixed_12	bam/SRR15324723_Aligned.sortedByCoord.out.bam

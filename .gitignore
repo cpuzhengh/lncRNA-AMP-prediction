@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+runs/
+input_data/
+05_genomics_and_riboseq/04_riboseq/bam/
+05_genomics_and_riboseq/04_riboseq/ref/
+05_genomics_and_riboseq/03_sequence_conservation/references/
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq*
+*.xtc
+*.trr
+*.mgf
+nohup.out

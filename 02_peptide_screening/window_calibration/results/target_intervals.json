@@ -1,0 +1,602 @@
+[
+ {
+  "amp_id": "DRAMP01603|Citropin",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_1",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP02933|Polyphemusin-1",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_2",
+  "insert_pos": 3
+ },
+ {
+  "amp_id": "DRAMP01255|Dybowskin-2CDYa",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_3",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP02851|Cathelicidin-1",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_4",
+  "insert_pos": 31
+ },
+ {
+  "amp_id": "DRAMP01368|Maculatin-2.1",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_5",
+  "insert_pos": 7
+ },
+ {
+  "amp_id": "DRAMP01764|Temporin-1TGa",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_6",
+  "insert_pos": 17
+ },
+ {
+  "amp_id": "DRAMP03854|R2",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_7",
+  "insert_pos": 188
+ },
+ {
+  "amp_id": "DRAMP02998|Apidaecin-1A",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_8",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP03310|Crabrolin",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_9",
+  "insert_pos": 86
+ },
+ {
+  "amp_id": "DRAMP03046|Orancis-protonectin",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_10",
+  "insert_pos": 17
+ },
+ {
+  "amp_id": "DRAMP01249|Dybowskin-2",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_11",
+  "insert_pos": 2
+ },
+ {
+  "amp_id": "DRAMP03856|W3",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_12",
+  "insert_pos": 54
+ },
+ {
+  "amp_id": "DRAMP18392|VK7",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_13",
+  "insert_pos": 4
+ },
+ {
+  "amp_id": "DRAMP01759|Temporin-1SPb",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_14",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01155|Ala14-uperin",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_15",
+  "insert_pos": 1
+ },
+ {
+  "amp_id": "DRAMP01152|Uperin-3.6",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_16",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP03003|Melectin",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_17",
+  "insert_pos": 14
+ },
+ {
+  "amp_id": "DRAMP01201|Schmackerin-C1",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_18",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01314|Phylloseptin",
+  "amp_len": 20,
+  "orf_id": "ENST00000831201.1_19",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01773|Temporin-1Oc",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_20",
+  "insert_pos": 83
+ },
+ {
+  "amp_id": "DRAMP03722|Cytotoxic",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_21",
+  "insert_pos": 89
+ },
+ {
+  "amp_id": "DRAMP01320|Ranacyclin-B-AL1",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_22",
+  "insert_pos": 34
+ },
+ {
+  "amp_id": "DRAMP01254|Dybowskin-1CDYa",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_23",
+  "insert_pos": 13
+ },
+ {
+  "amp_id": "DRAMP03857|R5",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_24",
+  "insert_pos": 7
+ },
+ {
+  "amp_id": "DRAMP01351|Tigerinin-2",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_25",
+  "insert_pos": 57
+ },
+ {
+  "amp_id": "DRAMP03852|G1",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_26",
+  "insert_pos": 18
+ },
+ {
+  "amp_id": "DRAMP02873|Myeloid",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_27",
+  "insert_pos": 17
+ },
+ {
+  "amp_id": "DRAMP02934|PM1-S",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_28",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01872|Brevinin-1SPd",
+  "amp_len": 20,
+  "orf_id": "ENST00000831201.1_29",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01821|Temporin-1Cc",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_30",
+  "insert_pos": 13
+ },
+ {
+  "amp_id": "DRAMP01357|Ranalexin-1Cb",
+  "amp_len": 20,
+  "orf_id": "ENST00000831201.1_31",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP18393|VK6",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_32",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP03853|G2",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_33",
+  "insert_pos": 4
+ },
+ {
+  "amp_id": "DRAMP01190|Andersonin-W2",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_34",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP01151|Uperin-3.5",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_35",
+  "insert_pos": 61
+ },
+ {
+  "amp_id": "DRAMP01606|Aurein-1.1",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_36",
+  "insert_pos": 97
+ },
+ {
+  "amp_id": "DRAMP01751|Temporin-LT1",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_37",
+  "insert_pos": 43
+ },
+ {
+  "amp_id": "DRAMP01248|Dybowskin-1",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_38",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP01771|Temporin-1Oa",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_39",
+  "insert_pos": 5
+ },
+ {
+  "amp_id": "DRAMP03859|W10",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_40",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP01360|Frenatin-1",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_41",
+  "insert_pos": 1
+ },
+ {
+  "amp_id": "DRAMP18389|VK12",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_42",
+  "insert_pos": 22
+ },
+ {
+  "amp_id": "DRAMP02470|Nosiheptide",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_43",
+  "insert_pos": 11
+ },
+ {
+  "amp_id": "DRAMP03044|Protonectin",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_44",
+  "insert_pos": 16
+ },
+ {
+  "amp_id": "DRAMP01105|Maximin-S4",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_45",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP03858|K7",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_46",
+  "insert_pos": 23
+ },
+ {
+  "amp_id": "DRAMP01154|Ala7-uperin",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_47",
+  "insert_pos": 14
+ },
+ {
+  "amp_id": "DRAMP01752|Temporin-LT2",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_48",
+  "insert_pos": 34
+ },
+ {
+  "amp_id": "DRAMP01819|Temporin-1Ca",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_49",
+  "insert_pos": 1
+ },
+ {
+  "amp_id": "DRAMP03477|Polybia-CP",
+  "amp_len": 12,
+  "orf_id": "ENST00000831201.1_50",
+  "insert_pos": 12
+ },
+ {
+  "amp_id": "DRAMP02970|Protegrin-1",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_51",
+  "insert_pos": 20
+ },
+ {
+  "amp_id": "DRAMP00765|Piceain",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_52",
+  "insert_pos": 17
+ },
+ {
+  "amp_id": "DRAMP01253|Dybowskin-6",
+  "amp_len": 20,
+  "orf_id": "ENST00000831201.1_53",
+  "insert_pos": 4
+ },
+ {
+  "amp_id": "DRAMP01617|Aurein-3.2",
+  "amp_len": 17,
+  "orf_id": "ENST00000831201.1_54",
+  "insert_pos": 26
+ },
+ {
+  "amp_id": "DRAMP02997|Apidaecin-1B",
+  "amp_len": 18,
+  "orf_id": "ENST00000831201.1_55",
+  "insert_pos": 2
+ },
+ {
+  "amp_id": "DRAMP01830|Temporin-1P",
+  "amp_len": 13,
+  "orf_id": "ENST00000831201.1_56",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP01358|Ranalexin-Vb",
+  "amp_len": 20,
+  "orf_id": "ENST00000831201.1_57",
+  "insert_pos": 71
+ },
+ {
+  "amp_id": "DRAMP01755|Temporin-1TSa",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_1",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP03855|R3",
+  "amp_len": 12,
+  "orf_id": "ENST00000831154.1_2",
+  "insert_pos": 14
+ },
+ {
+  "amp_id": "DRAMP01402|Odorranain-J-OA1",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_3",
+  "insert_pos": 37
+ },
+ {
+  "amp_id": "DRAMP02125|Hylin-a1",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_4",
+  "insert_pos": 10
+ },
+ {
+  "amp_id": "DRAMP01392|Odorranain-V1",
+  "amp_len": 12,
+  "orf_id": "ENST00000831154.1_5",
+  "insert_pos": 59
+ },
+ {
+  "amp_id": "DRAMP01403|Odorranain-J-OA2",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_6",
+  "insert_pos": 27
+ },
+ {
+  "amp_id": "DRAMP01607|Aurein-1.2",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_7",
+  "insert_pos": 12
+ },
+ {
+  "amp_id": "DRAMP01214|Kassinatuerin-2Ma",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_8",
+  "insert_pos": 6
+ },
+ {
+  "amp_id": "DRAMP01736|Temporin-ALi",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_9",
+  "insert_pos": 8
+ },
+ {
+  "amp_id": "DRAMP01647|DRP-PBN1",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_10",
+  "insert_pos": 58
+ },
+ {
+  "amp_id": "DRAMP03017|VESP-VB1",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_11",
+  "insert_pos": 10
+ },
+ {
+  "amp_id": "DRAMP01750|Temporin-1PLa",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_12",
+  "insert_pos": 11
+ },
+ {
+  "amp_id": "DRAMP02379|Grammistin",
+  "amp_len": 12,
+  "orf_id": "ENST00000831154.1_13",
+  "insert_pos": 5
+ },
+ {
+  "amp_id": "DRAMP02872|Myeloid",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_14",
+  "insert_pos": 94
+ },
+ {
+  "amp_id": "DRAMP01870|Brevinin-1SPb",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_15",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01614|Aurein-3.1",
+  "amp_len": 17,
+  "orf_id": "ENST00000831154.1_16",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01359|Ranalexin-1G",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_17",
+  "insert_pos": 34
+ },
+ {
+  "amp_id": "DRAMP02446|Antimicrobial",
+  "amp_len": 12,
+  "orf_id": "ENST00000831154.1_18",
+  "insert_pos": 89
+ },
+ {
+  "amp_id": "DRAMP01372|Odorranain-B1",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_19",
+  "insert_pos": 43
+ },
+ {
+  "amp_id": "DRAMP01618|Aurein-3.3",
+  "amp_len": 17,
+  "orf_id": "ENST00000831154.1_20",
+  "insert_pos": 10
+ },
+ {
+  "amp_id": "DRAMP01621|Bombinin-H1/H3",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_21",
+  "insert_pos": 1
+ },
+ {
+  "amp_id": "DRAMP01753|Temporin-1CEa",
+  "amp_len": 17,
+  "orf_id": "ENST00000831154.1_22",
+  "insert_pos": 77
+ },
+ {
+  "amp_id": "DRAMP01827|Temporin-1La",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_23",
+  "insert_pos": 20
+ },
+ {
+  "amp_id": "DRAMP01737|Temporin-ALj",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_24",
+  "insert_pos": 10
+ },
+ {
+  "amp_id": "DRAMP02366|Pleurocidin-like",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_25",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP00764|Piceain",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_26",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01626|Bombinin-H5",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_27",
+  "insert_pos": 7
+ },
+ {
+  "amp_id": "DRAMP01352|Tigerinin-3",
+  "amp_len": 12,
+  "orf_id": "ENST00000831154.1_28",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP02136|Antimicrobial",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_29",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01192|Andersonin-Y1",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_30",
+  "insert_pos": 7
+ },
+ {
+  "amp_id": "DRAMP01362|Frenatin-3",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_31",
+  "insert_pos": 10
+ },
+ {
+  "amp_id": "DRAMP01202|Fallaxidin",
+  "amp_len": 17,
+  "orf_id": "ENST00000831154.1_32",
+  "insert_pos": 20
+ },
+ {
+  "amp_id": "DRAMP01194|Andersonin-C1",
+  "amp_len": 13,
+  "orf_id": "ENST00000831154.1_33",
+  "insert_pos": 98
+ },
+ {
+  "amp_id": "DRAMP01189|Andersonin-W1",
+  "amp_len": 17,
+  "orf_id": "ENST00000831154.1_34",
+  "insert_pos": 7
+ },
+ {
+  "amp_id": "DRAMP01305|Phylloseptin-7",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_35",
+  "insert_pos": 14
+ },
+ {
+  "amp_id": "DRAMP02996|Apidaecin-2",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_36",
+  "insert_pos": 2
+ },
+ {
+  "amp_id": "DRAMP01354|Peptide",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_37",
+  "insert_pos": 1
+ },
+ {
+  "amp_id": "DRAMP01355|Ranalexin",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_38",
+  "insert_pos": 3
+ },
+ {
+  "amp_id": "DRAMP18387|VK14",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_39",
+  "insert_pos": 68
+ },
+ {
+  "amp_id": "DRAMP02135|Antimicrobial",
+  "amp_len": 18,
+  "orf_id": "ENST00000831154.1_40",
+  "insert_pos": 1
+ },
+ {
+  "amp_id": "DRAMP01812|Temporin-Rb",
+  "amp_len": 12,
+  "orf_id": "ENST00000831154.1_41",
+  "insert_pos": 27
+ },
+ {
+  "amp_id": "DRAMP01153|Ala4-uperin",
+  "amp_len": 17,
+  "orf_id": "ENST00000831154.1_42",
+  "insert_pos": 0
+ },
+ {
+  "amp_id": "DRAMP01191|Andersonin-X1",
+  "amp_len": 20,
+  "orf_id": "ENST00000831154.1_43",
+  "insert_pos": 6
+ }
+]

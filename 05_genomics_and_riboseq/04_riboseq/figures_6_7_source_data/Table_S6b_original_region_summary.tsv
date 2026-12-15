@@ -1,0 +1,13 @@
+mode	SRR	sample	sample_region_pairs	same_strand_overlap	no_overlap	no_eligible_psite	insufficient_psites	tested_not_passed	passed	with_eligible_psite	tested
+all	SRR2732970	Jurkat LTM	62	4	58	3	1	0	0	1	0
+all	SRR2733100	Jurkat CHX	62	7	55	3	3	1	0	4	1
+all	SRR20106168	THP-1	62	1	61	1	0	0	0	0	0
+all	SRR15324714	HBEC mock	62	0	62	0	0	0	0	0	0
+all	SRR15324723	HBEC infected	62	1	61	1	0	0	0	0	0
+all	ALL	All runs	310	13	297	8	4	1	0	5	1
+CDS_filtered	SRR2732970	Jurkat LTM	62	4	58	3	1	0	0	1	0
+CDS_filtered	SRR2733100	Jurkat CHX	62	7	55	6	1	0	0	1	0
+CDS_filtered	SRR20106168	THP-1	62	1	61	1	0	0	0	0	0
+CDS_filtered	SRR15324714	HBEC mock	62	0	62	0	0	0	0	0	0
+CDS_filtered	SRR15324723	HBEC infected	62	1	61	1	0	0	0	0	0
+CDS_filtered	ALL	All runs	310	13	297	11	2	0	0	2	0

@@ -1,0 +1,22 @@
+peptide_id	strain_label	strain	cc50_293t_ug_per_ml	cc50_raw2647_ug_per_ml	lower_cc50_ug_per_ml	mic_relation	mic_ug_per_ml	selectivity_relation	selectivity_index_or_limit
+13-3	A. baumannii	Acinetobacter baumannii ATCC 19606	32.3	76	32.3	=	2.0	=	16.15
+13-3	K. pneumoniae	Klebsiella pneumoniae ATCC 10031	32.3	76	32.3	=	4.0	=	8.075
+13-3	E. coli	Escherichia coli BNCC 125988	32.3	76	32.3	=	4.0	=	8.075
+13-3	S. aureus	Staphylococcus aureus ATCC 6538P	32.3	76	32.3	=	2.0	=	16.15
+13-3	MRSA	Methicillin-resistant Staphylococcus aureus ATCC 43300	32.3	76	32.3	=	2.0	=	16.15
+13-3	P. aeruginosa	Pseudomonas aeruginosa ATCC 27853	32.3	76	32.3	=	16.0	=	2.01875
+13-3	E. cloacae	Enterobacter cloacae ATCC 13047	32.3	76	32.3	=	64.0	=	0.5046875
+13-4	A. baumannii	Acinetobacter baumannii ATCC 19606	>256	237.8	237.8	=	4.0	=	59.45
+13-4	K. pneumoniae	Klebsiella pneumoniae ATCC 10031	>256	237.8	237.8	=	4.0	=	59.45
+13-4	E. coli	Escherichia coli BNCC 125988	>256	237.8	237.8	=	16.0	=	14.8625
+13-4	S. aureus	Staphylococcus aureus ATCC 6538P	>256	237.8	237.8	=	8.0	=	29.725
+13-4	MRSA	Methicillin-resistant Staphylococcus aureus ATCC 43300	>256	237.8	237.8	=	128.0	=	1.8578125
+13-4	P. aeruginosa	Pseudomonas aeruginosa ATCC 27853	>256	237.8	237.8	=	16.0	=	14.8625
+13-4	E. cloacae	Enterobacter cloacae ATCC 13047	>256	237.8	237.8	=	128.0	=	1.8578125
+13-9	A. baumannii	Acinetobacter baumannii ATCC 19606	>256	171.2	171.2	=	8.0	=	21.4
+13-9	K. pneumoniae	Klebsiella pneumoniae ATCC 10031	>256	171.2	171.2	=	8.0	=	21.4
+13-9	E. coli	Escherichia coli BNCC 125988	>256	171.2	171.2	=	32.0	=	5.35
+13-9	S. aureus	Staphylococcus aureus ATCC 6538P	>256	171.2	171.2	=	4.0	=	42.8
+13-9	MRSA	Methicillin-resistant Staphylococcus aureus ATCC 43300	>256	171.2	171.2	=	16.0	=	10.7
+13-9	P. aeruginosa	Pseudomonas aeruginosa ATCC 27853	>256	171.2	171.2	=	8.0	=	21.4
+13-9	E. cloacae	Enterobacter cloacae ATCC 13047	>256	171.2	171.2	>	256.0	<	0.66875
